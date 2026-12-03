@@ -83,17 +83,12 @@ My long-term goal is to become an **AI Engineer**, combining strong full stack e
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=muner99&show_icons=true&theme=tokyonight&hide_border=true"
-    height="160"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muner99&layout=compact&theme=tokyonight&hide_border=true"
-    height="160"
-    alt="Top Languages"
-  />
+  <img src="https://img.shields.io/github/followers/muner99?style=for-the-badge&logo=github&color=24283B" alt="Followers"/>
+  <img src="https://komarev.com/ghpvc/?username=muner99&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/stars/muner99/YOUR-REPO-NAME?style=for-the-badge&logo=github&color=F7B500" alt="Stars"/>
 </p>
 
 ## 🔥 GitHub Streak
