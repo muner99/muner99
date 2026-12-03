@@ -82,9 +82,6 @@ My long-term goal is to become an **AI Engineer**, combining strong full stack e
 </p>
 
 ## 📊 GitHub Stats
-
-## 📊 GitHub Stats
-
 <p align="center">
   <img src="https://img.shields.io/github/followers/muner99?style=for-the-badge&logo=github&color=24283B" alt="Followers"/>
   <img src="https://komarev.com/ghpvc/?username=muner99&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile Views"/>
