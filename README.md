@@ -18,13 +18,13 @@
   width="320"
 />
 
-I'm **Muner Yayha Mohamed**, a **Software Engineering Student** and **Junior Frontend Developer** passionate about building modern, responsive, and user-friendly web applications.
+I'm a Software Engineer with a Computer Science background who builds modern, user-friendly web applications from front end to back end.
+On the front end, I work with HTML, CSS, Tailwind CSS, JavaScript, TypeScript, and React.js. On the back end, I build with Python and Django, designing REST APIs and working with databases to power full stack features. I collaborate using Git and GitHub and apply Data Structures & Algorithms to solve problems efficiently.
+My long-term goal is to become an AI Engineer, combining strong full stack engineering skills with machine learning to build intelligent, impactful products.
 
-I work with **HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript, React.js**, and I use **Git & GitHub** to manage and collaborate on projects.
 
-I enjoy turning ideas into clean and interactive web experiences while continuously improving my skills and learning new technologies.
 
-🚀 My goal is to become a skilled **Full-Stack Developer** capable of building complete, scalable, and real-world applications from frontend to backend.
+
 
 <br clear="right"/>
 
